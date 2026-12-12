@@ -8,6 +8,7 @@
   --cat-b-bg: rgba(224, 83, 60, .12);
   --st-ok-fg: #1E7A46;
   --st-ok-bg: rgba(30, 122, 70, .12);
+  --com-skel: var(--surface-alt);
 }
 
 [data-theme="dark"] {
@@ -19,9 +20,11 @@
   --cat-b-bg: rgba(255, 129, 105, .17);
   --st-ok-fg: #6BD496;
   --st-ok-bg: rgba(74, 198, 126, .16);
+  --com-skel: rgba(236, 239, 244, .075);
 }
 
 .com-wrap {
+  width: 100%;
   max-width: 780px;
   padding-bottom: 72px;
 }
@@ -570,7 +573,7 @@ html[data-com-auth="pending"] .com-auth-pending {
 
 html[data-com-view="detail"] #com-list-view { display: none; }
 html[data-com-view="detail"] #com-detail-view { display: block; }
-html[data-com-view="detail"] #com-detail-skeleton { display: block; }
+html[data-com-view="detail"] #com-detail-skeleton { display: flex; }
 html[data-com-view="detail"] #com-detail-card,
 html[data-com-view="detail"] #com-replies-section { display: none; }
 
@@ -595,7 +598,7 @@ html[data-com-view="detail"] #com-replies-section { display: none; }
 .com-skel-pill,
 .com-skel-circle {
   display: block;
-  background: var(--surface-alt);
+  background: var(--com-skel);
   animation: com-skel-pulse 1.5s ease-in-out infinite;
 }
 
