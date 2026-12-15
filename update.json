@@ -1,33 +1,33 @@
 {
   "schemaVersion": 1,
-  "version": "1.0.219",
+  "version": "1.0.220",
   "publishedAt": "2026-12-15",
-  "releaseNotesUrl": "https://noteelus.github.io/release-notes/#v1.0.219",
-  "summary": "- Fixed a **macOS** screenshot freeze (~30\u201360 s) caused by synchronous `CGWindowListCreateImage` calls on the AppKit main thread hanging inside `replayd` proxying: frozen-screen selector capture now runs asynchronously off the main thread with a bounded timeout and uses **ScreenCaptureKit** (`SCScreenshotManager`) directly on macOS 14+ across screenshots, window captures, and scroll captures. - Made **Agenda** day tasks and scheduled subtasks much easier to spot across **Columns**, **List/Focus**, and **Mobile** views by framing them in a subtly accent-tinted **Tasks** zone with crisp cards, an accent left rail (solid for tasks, dashed for subtasks), and accent-outlined checkboxes.",
+  "releaseNotesUrl": "https://noteelus.github.io/release-notes/#v1.0.220",
+  "summary": "- Fixed a Desktop release crash (`VerifyError` in `AgendaTaskRow` caused by ProGuard stackmap preverification on local inline `Color` slots) and added full JVM bytecode verification of all packaged classes to the release self-test.",
   "assets": {
     "mac-apple-silicon": {
-      "name": "Noteelus-1.0.219-mac-apple-silicon.pkg",
-      "url": "https://github.com/Noteelus/noteelus.github.io/releases/download/v1.0.219/Noteelus-1.0.219-mac-apple-silicon.pkg",
-      "size": 149795285,
-      "sha256": "ff9389c0db4f6b085dcf28674519193f70bfc1da52ae34e89f4f69ad817c3fb9"
+      "name": "Noteelus-1.0.220-mac-apple-silicon.pkg",
+      "url": "https://github.com/Noteelus/noteelus.github.io/releases/download/v1.0.220/Noteelus-1.0.220-mac-apple-silicon.pkg",
+      "size": 149796375,
+      "sha256": "5443a5ec5e4fedf58d43cae7f707972b7009b8a176b4ded9571bab2c24cc1638"
     },
     "mac-intel": {
-      "name": "Noteelus-1.0.219-mac-intel.pkg",
-      "url": "https://github.com/Noteelus/noteelus.github.io/releases/download/v1.0.219/Noteelus-1.0.219-mac-intel.pkg",
-      "size": 163073810,
-      "sha256": "8eeb3418b7b912e0113ffb21cfddf3f90ec7c04bc163cb286b5aed285228c647"
+      "name": "Noteelus-1.0.220-mac-intel.pkg",
+      "url": "https://github.com/Noteelus/noteelus.github.io/releases/download/v1.0.220/Noteelus-1.0.220-mac-intel.pkg",
+      "size": 163088228,
+      "sha256": "648799b6810c89ffc0cfd4ad82f24f206fb67e517457ee747cbf05ae25bbc5ac"
     },
     "windows": {
-      "name": "Noteelus-1.0.219-windows.exe",
-      "url": "https://github.com/Noteelus/noteelus.github.io/releases/download/v1.0.219/Noteelus-1.0.219-windows.exe",
-      "size": 112875553,
-      "sha256": "3dfcadda814fddf68c194f5e59434383cc58113985d0c136e8e747e2b90131cf"
+      "name": "Noteelus-1.0.220-windows.exe",
+      "url": "https://github.com/Noteelus/noteelus.github.io/releases/download/v1.0.220/Noteelus-1.0.220-windows.exe",
+      "size": 112889554,
+      "sha256": "dff8b8373cf2b0264d692aa6f4ba45b39141f97c9ed12e8ce776a1fc55865c42"
     },
     "android": {
-      "name": "Noteelus-1.0.219-android.apk",
-      "url": "https://github.com/Noteelus/noteelus.github.io/releases/download/v1.0.219/Noteelus-1.0.219-android.apk",
+      "name": "Noteelus-1.0.220-android.apk",
+      "url": "https://github.com/Noteelus/noteelus.github.io/releases/download/v1.0.220/Noteelus-1.0.220-android.apk",
       "size": 16693682,
-      "sha256": "8bab532f3d47b24571a21242d8cc176d61b80e8bb8e2d5170011060a9c02d401"
+      "sha256": "4675f32e5ed9e7abc3e0c05992fc12de2cfed5f094568de8af46da903bae6b7b"
     }
   }
 }
