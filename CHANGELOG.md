@@ -2,6 +2,14 @@
 
 All notable releases of Noteelus are documented here.
 
+## [1.0.227] - 2026-12-16
+- Displayed the next undone subtask directly beneath the progress bar on collapsed **Agenda** task cards (Desktop and Mobile) with a one-click completion checkbox and clickable due date.
+- Scaled up **Agenda** mobile typography, spacing, and touch targets across both **Week** and **Day** views (header controls, Kanban tabs, 2-line task cards, pinned notes, 7-day overview with today highlight, hourly timeline, and magnet quick-tray) without changing Desktop density.
+
+## [1.0.226] - 2026-12-16
+- Fixed **Notes Map** canvas clipping so panning the graph never draws nodes or edges over the left sidebar, action bar, or top bar.
+- Fixed **Notes Map** right-rail layout so the **Filters** panel stacks cleanly above the open note inspector without overlapping, and fixed the duplicate `%%` in the similarity threshold label.
+
 ## [1.0.225] - 2026-12-16
 - Fixed **Google Tasks** sync so deleting a duplicate remote task rebinds to the surviving copy (with canonical smallest-ID convergence across devices) and never soft-deletes local **Agenda** tasks that hold subtasks or Noteelus links.
 - Removed legacy and backward-compatibility sync workarounds from **Google Tasks**, **Google Calendar** task reminders, and **Agenda Drive** sync for a simpler, direct pipeline.
