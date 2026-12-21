@@ -4,7 +4,7 @@
 </h1>
 
 **Plain-text notes that calculate, map &amp; seal.**  
-A local-first Markdown workspace in Kotlin Multiplatform for **macOS**, **Windows**, and **Android** (with iPhone &amp; iPad coming soon).
+A local-first Markdown workspace in Kotlin Multiplatform for **macOS**, **Windows**, **Linux**, **Android**, and **Web**.
 
 [Website](https://noteelus.github.io/) · [Source Code (AGPL-3.0)](https://github.com/Noteelus/Noteelus) · [User Guide](https://noteelus.github.io/guide/) · [Download Beta](https://noteelus.github.io/download/) · [Release Notes](https://noteelus.github.io/release-notes/) · [Français](README.fr.md)
 
