@@ -333,19 +333,41 @@ SOFTWARE.
 
 ## 6. Bundled Fonts (SIL OFL 1.1)
 
-- **IBM Plex Mono** (`composeApp/src/commonMain/composeResources/font/ibm_plex_mono_regular.ttf`)
-  - **Upstream URL**: https://github.com/google/fonts/tree/main/ofl/ibmplexmono
+- **Space Mono** (`core/resources/src/commonMain/composeResources/font/space_mono_regular.ttf`)
+  - **Upstream URL**: https://github.com/google/fonts/tree/main/ofl/spacemono
   - **Licence (SPDX)**: OFL-1.1
-  - **Copyright**: `Copyright © 2017 IBM Corp. with Reserved Font Name "Plex"`
-- **PT Mono** (`composeApp/src/commonMain/composeResources/font/pt_mono_regular.ttf`)
-  - **Upstream URL**: https://github.com/google/fonts/tree/main/ofl/ptmono
+  - **Copyright**: `Copyright 2016 The Space Mono Project Authors (https://github.com/googlefonts/spacemono)`
+- **Cascadia Code** (`core/resources/src/commonMain/composeResources/font/cascadia_code_regular.ttf`)
+  - **Upstream URL**: https://github.com/microsoft/cascadia-code
   - **Licence (SPDX)**: OFL-1.1
-  - **Copyright**: `Copyright (c) 2011, ParaType Ltd. (http://www.paratype.com/public), with Reserved Font Names "PT Sans", "PT Serif", "PT Mono" and "ParaType".`
-- **Literata** (`composeApp/src/commonMain/composeResources/font/literata_{regular,medium,semi_bold,bold}.ttf`)
+  - **Copyright**: `Copyright (c) 2019 - Present, Microsoft Corporation, with Reserved Font Name Cascadia Code.`
+- **Literata** (`core/resources/src/commonMain/composeResources/font/literata_{regular,medium,semi_bold,bold}.ttf`)
   - **Upstream URL**: https://github.com/googlefonts/literata
   - **Licence (SPDX)**: OFL-1.1
   - **Copyright**: `Copyright 2017 The Literata Project Authors (https://github.com/googlefonts/literata)`
-- **Nunito** (`composeApp/src/commonMain/composeResources/font/nunito_{light,regular,semi_bold,bold}.ttf`)
+- **Nunito** (`core/resources/src/commonMain/composeResources/font/nunito_{light,regular,semi_bold,bold}.ttf`)
   - **Upstream URL**: https://github.com/google/fonts/tree/57661967c8617c151bfbb804945cf64b21d5dad6/ofl/nunito
   - **Licence (SPDX)**: OFL-1.1
   - **Copyright**: `Copyright 2014 The Nunito Project Authors (https://github.com/googlefonts/nunito)`
+
+## 7. GeoNames (towns of the maps)
+
+- **Path in repository**: `core/resources/src/commonMain/composeResources/files/map/places_index.bin`
+- **Description**: Names, countries and coordinates of the towns of 5,000 inhabitants and more, taken from `cities5000.zip` and converted by `tools/map/build_places_index.py` (fewer columns, rounded coordinates, French names added). The other towns of the file come from Natural Earth (public domain) and from the official list of French communes, below.
+- **Upstream URL**: https://download.geonames.org/export/dump/
+- **Licence (SPDX)**: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)
+- **Attribution**: GeoNames (https://www.geonames.org/)
+
+## 8. OpenStreetMap and Photon (online search of the maps)
+
+- **Description**: The places found when a search on a map is run online, on the user's request only. Nothing of it is bundled with the app.
+- **Service**: Photon by komoot (https://photon.komoot.io)
+- **Licence of the data (SPDX)**: ODbL-1.0 (https://www.openstreetmap.org/copyright)
+- **Attribution**: © OpenStreetMap contributors
+
+## 9. French communes (towns of the maps)
+
+- **Description**: Names, populations and coordinates of the French communes of 2,000 inhabitants and more, converted by `tools/map/build_places_index.py` (fewer columns, rounded coordinates).
+- **Upstream URL**: https://geo.api.gouv.fr/decoupage-administratif (downloaded on 24 December 2026)
+- **Licence (SPDX)**: etalab-2.0 (Licence Ouverte 2.0, https://www.etalab.gouv.fr/licence-ouverte-open-licence)
+- **Attribution**: API Découpage administratif, Etalab, from the data of INSEE

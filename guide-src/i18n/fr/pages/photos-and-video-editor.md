@@ -7,6 +7,7 @@ Glissez vos photos, GIF animés, vidéos, mémos vocaux et PDF directement dans 
 - **Import rapide** : déposez des fichiers sur une note, collez une capture d'écran depuis le presse-papiers ou cliquez sur **Média** dans la barre d'outils.
 - **Galeries côte à côte** : placez deux photos ou plus sur la même ligne pour les disposer en mosaïque horizontale.
 - **GIF animés** : ils s'animent directement dans la note. Survolez ou touchez un GIF pour le mettre en pause ou le relancer, ou désactivez la lecture automatique dans *Réglages → Apparence*.
+- **Extraire le texte d'une image** : ouvrez le menu **•••** de l'image et choisissez **Extraire le texte**. Noteelus la lit sur votre appareil, affiche le texte pour que vous puissiez le corriger, puis l'insère sous l'image ou le copie. Sur Android, il lit l'alphabet latin, et le chinois quand le téléphone est réglé en chinois. Sur Linux, installez d'abord Tesseract.
 - **Réutiliser sans doublons** : réutiliser la même image ou le même PDF dans plusieurs notes ne conserve qu'une seule copie. Dans **Joindre des fichiers**, cliquez sur **Utiliser d'anciens fichiers** pour piocher parmi les fichiers déjà présents dans votre espace de travail.
 
 ## Éditeur photo assisté
@@ -42,7 +43,9 @@ Raccourcissez le début et la fin d'un clip, supprimez un temps mort au milieu, 
 
 Cliquez sur **Médias** dans la barre de gauche (ou appuyez sur [[⇧⌘F]] / [[Ctrl+Shift+F]]) pour parcourir toutes les pièces jointes de votre espace :
 
-- Filtrez par **Images**, **GIF**, **Vidéos**, **Sons** ou **PDF**, ou utilisez le filtre **Similaires** (lorsque la recherche sémantique est active) pour trouver des médias proches visuellement ou par le sens.
+- Filtrez par **Images**, **GIF**, **Vidéos**, **Sons** ou **PDF**.
+- Choisissez un fichier et cliquez sur **Filtrer** pour voir les fichiers similaires, les exclure, ou exclure tous les fichiers qu'une note utilise. Les mêmes choix sont dans le menu `⋮` de chaque fichier. Trouver les fichiers similaires demande la recherche sémantique.
+- Les filtres actifs viennent en premier dans la rangée des types de fichiers. Cliquez sur un filtre pour le retirer.
 - Voyez **quelles notes utilisent chaque fichier** et ouvrez l'une d'elles en un clic.
 - **Importez des fichiers autonomes** directement dans la galerie **Médias** sans les rattacher d'abord à une note, et **envoyez des fichiers via le réseau local** vers les appareils Noteelus proches sur le même Wi-Fi.
 - **Diagnostic et nettoyage** : consultez le nombre de notes liées, les fichiers corrompus, les résidus inutilisés (`0 note`) et les doublons Google Drive, avec des actions de nettoyage intégrées.

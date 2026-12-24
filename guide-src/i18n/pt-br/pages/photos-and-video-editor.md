@@ -7,6 +7,7 @@ Solte fotos, GIFs animados, vídeos, áudios de voz e PDFs diretamente em qualqu
 - **Importação rápida**: Arraste arquivos para uma nota, cole uma captura da área de transferência ou clique em **Mídia** na barra de ferramentas.
 - **Galerias lado a lado**: Coloque duas ou mais fotos na mesma linha para organizá-las em uma galeria horizontal.
 - **GIFs animados**: Reproduzem direto na nota. Passe o mouse ou toque em um GIF para pausar ou retomar, ou desative a reprodução automática em *Configurações → Aparência*.
+- **Extraia o texto de uma imagem**: Abra o menu **•••** da imagem e escolha **Extrair o texto**. O Noteelus lê a imagem no seu dispositivo, mostra o texto para você corrigir e depois o insere abaixo da imagem ou o copia. No Android ele lê o alfabeto latino, e também chinês quando o celular está em chinês. No Linux, instale antes o Tesseract.
 - **Reaproveite sem duplicar**: Usar a mesma imagem ou PDF em várias notas guarda apenas uma cópia. Em **Anexar arquivo(s)**, clique em **Usar arquivos anteriores** para escolher qualquer item que já está no seu espaço de trabalho.
 
 ## Editor de foto assistido
@@ -42,7 +43,9 @@ Apare o início e o fim de um vídeo, corte uma pausa no meio, adicione efeitos 
 
 Clique em **Mídia** na barra esquerda (ou pressione [[⇧⌘F]] / [[Ctrl+Shift+F]]) para navegar por todos os anexos do seu espaço de trabalho:
 
-- Filtre por **Imagens**, **GIFs**, **Vídeos**, **Sons** ou **PDFs**, ou use o filtro **Semelhantes** (quando a Busca semântica estiver ativa) para encontrar mídias visual ou semanticamente relacionadas.
+- Filtre por **Imagens**, **GIFs**, **Vídeos**, **Sons** ou **PDFs**.
+- Escolha um arquivo e clique em **Filtrar** para ver os arquivos semelhantes, ocultá-los ou ocultar todos os arquivos que uma nota usa. As mesmas opções estão no menu `⋮` de cada arquivo. Encontrar arquivos semelhantes requer a Busca semântica.
+- Os filtros ativos aparecem primeiro na linha dos tipos de arquivo. Clique em um para removê-lo.
 - Veja **quais notas usam cada arquivo** e vá direto para qualquer uma delas.
 - **Importar arquivos avulsos** direto para a galeria **Mídia** sem precisar anexá-los a uma nota antes, e **enviar arquivos pela LAN** para outros dispositivos Noteelus na mesma rede Wi-Fi.
 - **Diagnóstico e limpeza de arquivos**: Confira a contagem de uso em notas, arquivos corrompidos, restos sem uso (`0 nota`) e duplicatas do Google Drive, com ações de limpeza integradas.

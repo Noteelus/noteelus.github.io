@@ -2,6 +2,62 @@
 
 All notable releases of Noteelus are documented here.
 
+## [1.0.297] - 2026-12-24
+- Screenshot editor: the Highlighter tool now reads text lines on the screenshot. It shows a live vertical capsule preview sized to the line under the pointer, locks smoothly along the line when dragging horizontally, highlights a word on double-click, and uses Option (Alt on Windows/Linux) for a free rectangle.
+- Mac: clicking a file or link in the tray popover or hover preview opens Finder or your browser without bringing Noteelus's hidden main window in front of other apps.
+
+## [1.0.296] - 2026-12-24
+- Tablet mode: the bottom bar and its orange switch are gone. The rail of the panel stays at the left edge of the window, and its first button opens the list of notes and closes it. Beside a single pane the list is a card. Over the editor and the note it opens attached to the rail, as on a phone.
+- Tablet mode: going from the note to the editor or to both is quicker on a long note, and dragging the bar between them is smoother.
+- Tablet mode: the app could close when the list of notes moved beside the note. Fixed.
+- iPad, iPhone: a crash report you agree to send now says where in the app the crash happened. It still carries no text from your notes.
+
+## [1.0.295] - 2026-12-24
+- Mac, Windows, Linux: closing Noteelus while the smart search is still reading notes or pictures no longer crashes the app.
+
+## [1.0.292] - 2026-12-24
+- Sharing: a file shared by link or QR code can be protected with a 4-digit code. The page asks for it before it shows the files, and five wrong tries block it until you give a new one.
+
+## [1.0.291] - 2026-12-24
+- Sharing: **Share by link / QR code** gives a file or a note to someone on the same Wi-Fi who does not have Noteelus. They scan the code or open the link in a browser and download it from your device. A note arrives as a PDF with its attached files. No size limit. From Mac, Windows, Linux, Android, iPhone and iPad.
+- Sharing between two Noteelus devices: files saved to the disk no longer have a size limit (150 MB before). They go from disk to disk, and the free space is checked first. Both devices need this version.
+- Sharing between two Noteelus devices: a transfer longer than 30 seconds is no longer cut, a card shows its progress, and a cross cancels it.
+
+## [1.0.290] - 2026-12-24
+- Maps: the button that moves a 3D globe instead of turning it is now a hand, and each button of the zoom bar shows its name under the pointer.
+
+## [1.0.288] - 2026-12-24
+- Scrolling a long note or the editor takes about half the processor time it took, on iPad and iPhone above all: less heat and battery.
+- Maps: every French commune of 2,000 inhabitants and more is now found offline, Bourgoin-Jallieu and Évry-Courcouronnes included. Two towns of the same name are told apart by their department.
+
+## [1.0.287] - 2026-12-24
+- Pictures: **Extract text**, in a picture's menu, reads the text of a photo, a receipt or a screenshot on the device itself. The text shows first and can be corrected, then goes under the picture or to the clipboard. On Mac, iPhone, iPad, Android, Windows, and on Linux with Tesseract installed. On Android it reads the Latin alphabet, and Chinese when the app is in Chinese.
+- Mac: **Extract Text (OCR)** in the tray menu now finds the language of the text by itself, Chinese included (macOS 13 or later).
+
+## [1.0.286] - 2026-12-24
+- Maps: when a town is not in the offline list, the button under the search now says **Search again with online results**. Each result is marked offline or online.
+- Maps: Dunkerque shows under its French name instead of Dunkirk.
+
+## [1.0.285] - 2026-12-24
+- Maps: the search for a stop now knows more than 62,000 cities and towns offline, instead of 7,467. In France, 1,900 towns instead of 61.
+- Maps: a search online shows its results first, with the places before the streets, shops and bus stops of the same name, and says when the service did not answer.
+- Maps: choosing a town in the editor's list writes its coordinates when its name alone is not enough to find it again.
+
+## [1.0.283] - 2026-12-24
+- Media: a **Filter** button on the selected file shows the files similar to it, excludes them, or excludes every file a note uses. The same choices are in each file's menu.
+- Media: active filters now stand first in the row of file types, each with a cross to remove it. They add up with one another, with the file types and with the search.
+- Tablet mode: the handle between the editor and the note is the desktop's coral bar with its three grips. A pane that has the window to itself keeps a small tab on the edge, which brings the other one back.
+- Tablet mode: the note has its header as on the desktop, with its title, the note switcher and three dots: note alone, editor alone, full screen.
+- Tablet mode: the editor's tabs and buttons stand in a band that matches the note's header.
+- Tablet mode: a double tap on the note's title in its header renames it, and the on-screen keyboard's Done key confirms.
+- Tablet mode: the notes panel that comes over the editor and the note now sits against the left edge of the screen, from top to bottom, as the drawer does on a phone.
+
+## [1.0.282] - 2026-12-24
+- Tablet mode: the editor is now on the left and the note on the right, as on the desktop.
+- Tablet mode: the notes panel no longer covers the screen. It stands beside the note or the editor when one of them has the window, and comes over them, no wider than itself, when both show.
+- Whiteboard on touch screens: a second finger moves and zooms the board without leaving a mark, a stylus draws while a finger moves the board, and the eraser end of a stylus erases.
+- iPhone and iPad: the Agenda has a close button.
+
 ## [1.0.281] - 2026-12-24
 - Added **Tablet mode** on wide Android tablets and iPad with a side-by-side split editor and note preview, two-column **Settings**, a side-by-side **Agenda** day note, and a **Tablet mode** option in Settings.
 - Published Noteelus on the **Ubuntu Snap Store** (`sudo snap install noteelus`) and disabled the built-in self-updater inside Snap packages so `snapd` handles updates cleanly.
