@@ -109,6 +109,8 @@ string|action_item_agenda_short|5pel56iL
 string|action_item_agenda|5pel56iL
 string|action_item_bookmark_note_short|5Lmm562+
 string|action_item_bookmark_note|5Lmm562+
+string|action_item_comic_library_short|5Lmm5bqT
+string|action_item_comic_library|5Lmm5bqT
 string|action_item_download_folder_short|5paH5Lu25aS5
 string|action_item_download_folder|5LiL6L295paH5Lu25aS5
 string|action_item_download_note_short|5LiL6L29
@@ -505,6 +507,7 @@ string|comic_info_title|5ryr55S75L+h5oGv
 string|comic_info_year|5bm05Lu9
 string|comic_insert_page_to_note|5bCG5pW06aG15o+S5YWl56yU6K6w
 string|comic_library_all_series|5YWo6YOo57O75YiX
+string|comic_library_close_a11y|5YWz6Zet5Lmm5bqT
 string|comic_library_continue_reading|57un57ut6ZiF6K+7
 string|comic_library_edit_metadata_hint|5L+d5a2Y5bm25ZCM5q2l5ZyoIE5vdGVlbHVzIOS4re+8jOS4jeS8muS/ruaUueWOn+Wni+WOi+e8qeWMheaWh+S7tuOAgg==
 string|comic_library_edit_metadata|57yW6L6R5ryr55S75YWD5pWw5o2u
@@ -521,6 +524,10 @@ string|comic_library_filter_unread|5pyq6K+7
 string|comic_library_import|5a+85YWl5ryr55S7
 string|comic_library_mark_read|5qCH6K6w5Li65bey6K+7
 string|comic_library_mark_unread|5qCH6K6w5Li65pyq6K+7
+string|comic_library_no_results|5rKh5pyJ56ym5ZCI5q2k562b6YCJ5p2h5Lu255qE5ryr55S7
+string|comic_library_open_note|5omT5byA56yU6K6w
+string|comic_library_reset_filters|5pi+56S65YWo6YOo
+string|comic_library_search_hint|5pCc57Si5ryr55S744CB57O75YiX4oCm
 string|comic_library_series_issues|JTEkZCDljbc=
 string|comic_library_series_progress|5bey6K+7ICUxJGQvJTIkZA==
 string|comic_library_standalone_series|5Y2V6KGM5pys
@@ -1274,8 +1281,6 @@ string|gallery_library_status_online_only|5LuF5a2Y5YKo5ZyoIEdvb2dsZSBEcml2ZSDkuI
 string|gallery_library_status_orphan|5q6L55WZ5paH5Lu277ya5rKh5pyJ5Lu75L2V56yU6K6w5byV55So5q2k5paH5Lu2
 string|gallery_library_status_standalone|5L+d5a2Y5Zyo4oCc5aqS5L2T4oCd5Lit77yM5pyq6ZmE5Yqg5Yiw5Lu75L2V56yU6K6w44CC
 string|gallery_library_title|5aqS5L2T
-string|gallery_mode_all_media|5YWo6YOo5aqS5L2T
-string|gallery_mode_comic_library|5ryr55S75Lmm5bqT
 string|gallery_no_match_filters|6L+Z5Lqb562b6YCJ5p2h5Lu25LiL5rKh5pyJ5paH5Lu2
 string|gallery_no_match_tags|5rKh5pyJ5ZCM5pe25YyF5ZCr6L+Z5Lqb5qCH562+55qE5paH5Lu2
 string|gallery_no_match|5rKh5pyJ5LiO4oCcJTEkc+KAneWMuemFjeeahOaWh+S7tg==
@@ -2226,6 +2231,7 @@ string|settings_sharing_tab_outgoing|5bey5YWx5Lqr
 string|settings_shortcut_agenda|5pel56iL
 string|settings_shortcut_back|5LiK5LiA56+H56yU6K6w
 string|settings_shortcut_bold|5Yqg57KX
+string|settings_shortcut_comic_library|5Lmm5bqT
 string|settings_shortcut_files|5aqS5L2T
 string|settings_shortcut_find|5p+l5om+
 string|settings_shortcut_forward|5LiL5LiA56+H56yU6K6w
