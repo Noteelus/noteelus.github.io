@@ -1773,7 +1773,9 @@ string|media_editor_video_zoom_out|Wm9vbSBvdXQgdGltZWxpbmU=
 string|media_editor_video_zoom_reset|UmVzZXQgdGltZWxpbmUgem9vbQ==
 string|menu_text_copy|Q29weQ==
 string|menu_text_cut|Q3V0
+string|menu_text_extend_selection|U2VsZWN0IGJsb2Nrcw==
 string|menu_text_paste|UGFzdGU=
+string|menu_text_select_all_note|U2VsZWN0IGVudGlyZSBub3Rl
 string|menu_text_select_all|U2VsZWN0IGFsbA==
 string|merge_button|TWVyZ2U=
 string|merge_done|4oCcJTEkc+KAnSBpcyBtZXJnZWQu
@@ -2039,6 +2041,10 @@ string|notes_map_zoom_fit_a11y|UmVzZXQgdmlldw==
 string|notes_map_zoom_in_a11y|Wm9vbSBpbg==
 string|notes_map_zoom_out_a11y|Wm9vbSBvdXQ=
 string|pane_header_switch_note|U3dpdGNoIG5vdGU=
+string|pane_selection_extend_down|SW5jbHVkZSBibG9jayBiZWxvdw==
+string|pane_selection_extend_up|SW5jbHVkZSBibG9jayBhYm92ZQ==
+string|pane_selection_handle_end|U2VsZWN0aW9uIGVuZCBoYW5kbGU=
+string|pane_selection_handle_start|U2VsZWN0aW9uIHN0YXJ0IGhhbmRsZQ==
 string|phone_install_android|QW5kcm9pZA==
 string|phone_install_expired|VGhlIGxpbmsgaGFzIGNsb3NlZCBhZnRlciB0ZW4gbWludXRlcy4gQ2xvc2UgdGhpcyBndWlkZSBhbmQgb3BlbiBpdCBhZ2FpbiBmb3IgYSBuZXcgY29kZS4=
 string|phone_install_iphone|VGhlIGlQaG9uZSBhcHAgaXMgbm90IGRpc3RyaWJ1dGVkIHlldC4=
