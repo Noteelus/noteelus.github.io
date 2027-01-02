@@ -8,11 +8,11 @@
   <updated>2027-01-02T00:00:00Z</updated>
   <author><name>Noteelus</name></author>
   <entry>
-    <id>https://noteelus.github.io/release-notes/#v1.0.382</id>
-    <title>Noteelus v1.0.382</title>
+    <id>https://noteelus.github.io/release-notes/#v1.0.387</id>
+    <title>Noteelus v1.0.387</title>
     <updated>2027-01-02T00:00:00Z</updated>
-    <link rel="alternate" href="https://noteelus.github.io/release-notes/#v1.0.382"/>
-    <summary type="text">- Hidden titles (Masqués) and smoother Comic Library: hide collections, series, or individual comics behind biometrics (Touch ID, Face ID, Windows Hello) or an optional dedicated password. This acts as an app-level filter with no archive encryption, syncs rules via Google Drive, and hides items across Library, Search, Quick Open (⌘P), LAN sharing, and MCP. Removed list/grid hover hide menus (hide from the collection header, series detail, or Sources dialog instead), moved filter/lock work off the UI thread with LRU snapshot caching, eliminated 1-frame transition flashes and dimming stalls, and</summary>
+    <link rel="alternate" href="https://noteelus.github.io/release-notes/#v1.0.387"/>
+    <summary type="text">- Reading orders Publication / Chronological switcher: replaced the Reading Order 100% View toggle with a Publication / Chronological switcher on the Covers timeline, displaying optional in-universe era labels (eraLabel) and preserving focus across mode switches. Added timelineOrder and eraLabel support in synced reading orders and MCP tools. - Hidden titles (Masqués) and smoother Comic Library: hide collections, series, or individual comics behind biometrics (Touch ID, Face ID, Windows Hello) or an optional dedicated password. This acts as an app-level filter with no archive encryption, syncs</summary>
   </entry>
   <entry>
     <id>https://noteelus.github.io/release-notes/#v1.0.376</id>
